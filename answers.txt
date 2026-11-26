@@ -1,0 +1,34 @@
+Exercise 1:Process Creation
+The fork() function creates a child process The program prints the PID of the parent and child processes
+
+
+Exercise 2:Background Process
+The & symbol runs a process in the background. The jobs command shows the background jobs
+ 
+
+Exercise 3:Stopping a Process
+The ps command shows running processes. The kill command terminates a process using its PID
+
+
+Exercise 4:Pausing and Resuming
+The kill -STOP command pauses a process The kill -CONT command resumes it
+
+
+Exercise 5:Linker
+The program uses two C files The first file contains a function, and the second file calls it
+
+
+Exercise 6:Loader
+The program prints a simple message. The ldd command shows the shared libraries used by the program
+
+
+Job of the Linker
+The linker combines object files to create an executable program
+
+
+Job of the Loader
+The loader loads the program into memory and prepares it to run
+
+
+Makefile
+The Makefile helps compile all programs using the make command
